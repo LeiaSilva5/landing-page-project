@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Helvetica;
+    box-sizing: border-box;
+}
+h1,
+h2,
+h3,
+h4,
+h5{
+    color: #333;
+    font-weight: bold;
+}
+
+p{
+    color: #70747a;
+}
+
+
+/*NavBar*/
+.main-banner{
+    background-image: url("img/foto-aerea-bonita-de-falesias-rochosas-mar-em-um-dia-ensolarado.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 550px;
+}
+.nav-container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    align-items: center;
+}
+.nav-container .icon{
+    margin: 10px;
+}
+.icon h4{
+    font-size: 35px;
+    color: #f5f9ff;
+    font-weight: bold;
+}
+.navbar-itens ul{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin: 20px;
+}
+.navbar-itens ul li{
+    list-style: none;
+    margin: 10px;
+    padding: 10px;
+}
+.navbar-itens ul li a{
+    text-decoration: none;
+    font-size: 28;
+    color: #f5f9ff;
+}
+.banner-content{
+    width: 400px;
+    margin: 75px;
+    padding: 10px;
+}
+.banner-content h2{
+    font-size: 45px;
+    color: #e7eef6;
+}
+.banner-content p{
+    font-size: 25px;
+    color: #e7eef6;
+    font-weight: bold;
+}
+
